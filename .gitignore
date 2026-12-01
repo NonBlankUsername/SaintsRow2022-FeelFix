@@ -1,0 +1,7 @@
+vanilla/
+mod_data/
+extracted/
+*.vpp_pc
+*.str2_pc
+*.wem_pad
+__pycache__/
