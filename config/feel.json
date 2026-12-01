@@ -1,0 +1,24 @@
+{
+  "comment": "Multipliers apply to numeric text inside matching XML-style tags. 1.0 leaves a value alone. Tags that are not present in a file are skipped.",
+  "weapons": {
+    "file_name_contains": ["weapon"],
+    "tags": {
+      "Player_Damage": 1.35,
+      "NPC_Damage": 1.2,
+      "Ragdoll_Force_Shoot": 1.5,
+      "Ragdoll_Force": 1.4,
+      "Player_Spread_Max": 0.85,
+      "Player_Spread_Min": 0.85
+    }
+  },
+  "vehicles": {
+    "file_name_contains": ["vehicle", "_veh"],
+    "tags": {
+      "Torque": 1.15,
+      "Top_Speed": 1.05,
+      "Angular_Damping": 0.65,
+      "Viscosity": 0.8,
+      "Viscosity_Friction": 0.85
+    }
+  }
+}
